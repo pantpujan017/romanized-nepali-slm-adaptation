@@ -1,6 +1,6 @@
 # Adapting Small Language Models to Romanized Nepali
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#citation)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.12628-b31b1b.svg)](https://arxiv.org/abs/2611.12628)
 [![ACM TALLIP](https://img.shields.io/badge/ACM%20TALLIP-under%20review-1f4e9a.svg)](#citation)
 [![Code licence: MIT](https://img.shields.io/badge/code-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
@@ -229,11 +229,14 @@ If you use this code or these results, please cite the preprint. The arXiv ident
 
 ```bibtex
 @article{pant2026romanizednepali,
-  title   = {Adapting Small Language Models to Romanized Nepali: Tokenizer Fertility, Reference Likelihood and Generation Metrics},
-  author  = {Pant, Pujan and Newpane, Sagar and Sitaula, Hari and Sakhakarmy, Manish},
-  journal = {arXiv preprint},
-  year    = {2026},
-  note    = {Under review at ACM Transactions on Asian and Low-Resource Language Information Processing}
+  title         = {Adapting Small Language Models to Romanized Nepali: Tokenizer Fertility, Reference Likelihood and Generation Metrics},
+  author        = {Pant, Pujan and Newpane, Sagar and Sitaula, Hari and Sakhakarmy, Manish},
+  journal       = {arXiv preprint arXiv:2611.12628},
+  year          = {2026},
+  eprint        = {2611.12628},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.12628},
+  note          = {Under review at ACM Transactions on Asian and Low-Resource Language Information Processing}
 }
 ```
 
